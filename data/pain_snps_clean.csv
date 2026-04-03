@@ -1,0 +1,108 @@
+rsid,chromosome,position,trait,pvalue,gene,study
+rs10888692,chr1,50525801,Multisite chronic pain,5E-9,FAF1,Johnston KJA
+rs197422,chr1,111774890,Multisite chronic pain,2E-9,"DDX20, KCND3",Johnston KJA
+rs59898460,chr1,150520528,Multisite chronic pain,9E-12,FALEC,Johnston KJA
+rs12071912,chr1,243078312,Multisite chronic pain,5E-9,LINC01347,Johnston KJA
+rs4852567,chr2,80476254,Multisite chronic pain,4E-8,CTNNA2,Johnston KJA
+rs7628207,chr3,49717537,Multisite chronic pain,8E-10,"GMPPB, AMIGO3, RNF123",Johnston KJA
+rs28428925,chr3,107575787,Multisite chronic pain,1E-9,BBX,Johnston KJA
+rs6770476,chr3,136355078,Multisite chronic pain,9E-9,STAG1,Johnston KJA
+rs34811474,chr4,25407216,Multisite chronic pain,3E-11,ANAPC4,Johnston KJA
+rs13135092,chr4,102276925,Multisite chronic pain,2E-13,SLC39A8,Johnston KJA
+rs13136239,chr4,139987601,Multisite chronic pain,4E-8,MAML3,Johnston KJA
+rs6869446,chr5,66274779,Multisite chronic pain,1E-8,LINC02065 - LINC02229,Johnston KJA
+rs1976423,chr5,104706942,Multisite chronic pain,8E-9,NIHCOLE - RNU6-334P,Johnston KJA
+rs17474406,chr5,123396648,Multisite chronic pain,2E-8,CEP120,Johnston KJA
+rs1946247,chr5,161409614,Multisite chronic pain,5E-8,GABRB2,Johnston KJA
+rs11751591,chr6,33826438,Multisite chronic pain,3E-10,MLN - LINC01016,Johnston KJA
+rs6907508,chr6,34624313,Multisite chronic pain,1E-8,ILRUN,Johnston KJA
+rs6926377,chr6,144784218,Multisite chronic pain,8E-9,UTRN,Johnston KJA
+rs10259354,chr7,3447782,Multisite chronic pain,3E-8,SDK1,Johnston KJA
+rs7798894,chr7,21513377,Multisite chronic pain,2E-8,SP4,Johnston KJA
+rs6966540,chr7,96098655,Multisite chronic pain,3E-8,DYNC1I1,Johnston KJA
+rs12537376,chr7,114384998,Multisite chronic pain,2E-9,FOXP2,Johnston KJA
+rs11786084,chr8,141641609,Multisite chronic pain,2E-8,C8orf90 - MIR1302-7,Johnston KJA
+rs10992729,chr9,93418793,Multisite chronic pain,1E-9,Y_RNA - FAM120AOS,Johnston KJA
+rs6478241,chr9,116490350,Multisite chronic pain,3E-9,ASTN2,Johnston KJA
+rs2183271,chr10,21668300,Multisite chronic pain,3E-8,MLLT10,Johnston KJA
+rs11599236,chr10,104694914,Multisite chronic pain,3E-8,SORCS3,Johnston KJA
+rs12765185,chr10,133163573,Multisite chronic pain,4E-8,KNDC1,Johnston KJA
+rs61883178,chr11,16296233,Multisite chronic pain,2E-10,SOX6,Johnston KJA
+rs1443914,chr13,53343095,Multisite chronic pain,3E-11,RN7SL618P - ZNF646P1,Johnston KJA
+rs12435797,chr14,73330961,Multisite chronic pain,4E-8,NUMB,Johnston KJA
+rs2006281,chr14,103861395,Multisite chronic pain,3E-8,PPP1R13B-DT,Johnston KJA
+rs2386584,chr15,90996342,Multisite chronic pain,3E-11,VPS33B-DT,Johnston KJA
+rs285026,chr16,77066192,Multisite chronic pain,2E-8,LINC02125 - MON1B,Johnston KJA
+rs11871043,chr17,45095481,Multisite chronic pain,2E-9,NMT1,Johnston KJA
+rs11079993,chr17,52224192,Multisite chronic pain,6E-12,CA10 - LINC01982,Johnston KJA
+rs62098013,chr18,53337491,Multisite chronic pain,4E-11,DCC,Johnston KJA
+rs2424248,chr20,19669680,Multisite chronic pain,4E-10,SLC24A3,Johnston KJA
+rs10660361,chr6,33773595,Multisite chronic pain,2E-8,LEMD2,Johnston KJA
+rs16909443,chr11,6171232,Multisite chronic pain,4E-8,OR52B2 - OR52W1,Johnston KJA
+rs909001,chr1,31731046,Multisite chronic pain,3E-8,ADGRB2,Johnston KJA
+rs197441,chr1,111741033,Multisite chronic pain,4E-10,"INKA2, INKA2-AS1",Johnston KJA
+rs12033257,chr1,111775862,Multisite chronic pain,3E-8,KCND3,Johnston KJA
+rs509345,chr1,150303594,Multisite chronic pain,1E-10,MRPS21,Johnston KJA
+rs367563576,chr1,150522903,Multisite chronic pain,2E-11,FALEC,Johnston KJA
+rs9700909,chr1,243091822,Multisite chronic pain,4E-9,LINC01347,Johnston KJA
+rs6721975,chr2,5692535,Multisite chronic pain,3E-8,SOX11,Johnston KJA
+rs5832889,chr2,99886935,Multisite chronic pain,2E-8,AFF3,Johnston KJA
+rs112908707,chr3,49828196,Multisite chronic pain,4E-10,UBA7 - TRAIP,Johnston KJA
+rs62260755,chr3,49860885,Multisite chronic pain,5E-9,CAMKV,Johnston KJA
+rs13067082,chr3,50184282,Multisite chronic pain,4E-8,SEMA3F,Johnston KJA
+rs144433312,chr3,84542357,Multisite chronic pain,1E-8,SRRM1P2 - LINC00971,Johnston KJA
+rs62263345,chr3,107533343,Multisite chronic pain,5E-10,BBX,Johnston KJA
+rs28750366,chr3,136642213,Multisite chronic pain,4E-8,STAG1,Johnston KJA
+rs56203712,chr4,25340984,Multisite chronic pain,1E-11,ZCCHC4,Johnston KJA
+rs201081507,chr4,101759884,Multisite chronic pain,9E-9,BANK1,Johnston KJA
+rs285027,chr16,77067035,Multisite chronic pain,9E-9,LINC02125 - MON1B,Johnston KJA
+rs967823,chr17,52239916,Multisite chronic pain,2E-11,CA10 - LINC01982,Johnston KJA
+rs35518690,chr18,44556998,Multisite chronic pain,2E-8,LINC01478,Johnston KJA
+rs2043187,chr18,52868035,Multisite chronic pain,4E-10,DCC,Johnston KJA
+rs72922230,chr18,52868037,Multisite chronic pain,4E-10,DCC,Johnston KJA
+rs767443167,chr18,53095793,Multisite chronic pain,1E-8,DCC,Johnston KJA
+rs8089828,chr18,53143355,Multisite chronic pain,1E-9,DCC,Johnston KJA
+rs8099145,chr18,53217302,Multisite chronic pain,2E-12,DCC,Johnston KJA
+rs12968428,chr18,53223855,Multisite chronic pain,2E-9,DCC,Johnston KJA
+rs17410557,chr18,53250021,Multisite chronic pain,1E-11,DCC,Johnston KJA
+rs773737322,chr18,53320071,Multisite chronic pain,1E-10,DCC,Johnston KJA
+rs1367635,chr18,53335039,Multisite chronic pain,5E-9,DCC,Johnston KJA
+rs766498304,chr18,53344870,Multisite chronic pain,8E-9,DCC,Johnston KJA
+rs10164055,chr18,53393230,Multisite chronic pain,3E-8,DCC,Johnston KJA
+rs16980973,chr20,19667849,Multisite chronic pain,2E-10,SLC24A3,Johnston KJA
+rs35072907,chr1,50723884,Multisite chronic pain,2E-8,FAF1,Johnston KJA
+rs147903676,chr2,5695221,Multisite chronic pain,2E-8,SOX11,Johnston KJA
+rs3080367,chr5,58280732,Multisite chronic pain,3E-8,LINC02101 - PLK2,Johnston KJA
+rs62381120,chr5,120840635,Multisite chronic pain,4E-8,RNU4-69P - RPL23AP44,Johnston KJA
+rs74274428,chr5,171415423,Multisite chronic pain,3E-8,NPM1 - FGF18,Johnston KJA
+rs151060048,chr6,34665292,Multisite chronic pain,5E-9,ILRUN,Johnston KJA
+rs55671932,chr7,150859715,Multisite chronic pain,4E-8,AOC1,Johnston KJA
+rs6997840,chr8,140648262,Multisite chronic pain,3E-8,ERICD - PTK2,Johnston KJA
+rs7869969,chr9,93455165,Multisite chronic pain,1E-9,FAM120A,Johnston KJA
+rs17553733,chr11,16340543,Multisite chronic pain,2E-10,SOX6,Johnston KJA
+rs2118362,chr11,16351537,Multisite chronic pain,1E-8,SOX6,Johnston KJA
+rs55670730,chr11,43598458,Multisite chronic pain,4E-8,MIR670HG,Johnston KJA
+rs7303462,chr12,23821977,Multisite chronic pain,5E-8,SOX5,Johnston KJA
+rs184483429,chr12,107226328,Multisite chronic pain,5E-8,CRY1 - SETP7,Johnston KJA
+rs2759694,chr13,53121243,Multisite chronic pain,3E-8,LINC01065,Johnston KJA
+rs67128127,chr13,53314866,Multisite chronic pain,7E-9,RN7SL618P - ZNF646P1,Johnston KJA
+rs7335163,chr13,53415840,Multisite chronic pain,7E-9,ZNF646P1 - LINC00558,Johnston KJA
+rs17574479,chr13,53475354,Multisite chronic pain,3E-9,ZNF646P1 - LINC00558,Johnston KJA
+rs34521521,chr14,73365611,Multisite chronic pain,5E-8,NUMB,Johnston KJA
+rs4886649,chr15,75036254,Multisite chronic pain,2E-8,PPCDC,Johnston KJA
+rs34003284,chr13,53328741,Multisite chronic pain,3E-10,RN7SL618P - ZNF646P1,Johnston KJA
+rs13109404,chr4,101975434,Multisite chronic pain,1E-9,BANK1,Johnston KJA
+rs10076888,chr5,104450786,Multisite chronic pain,1E-8,NIHCOLE - RNU6-334P,Johnston KJA
+rs147831713,chr5,104451467,Multisite chronic pain,1E-8,NIHCOLE - RNU6-334P,Johnston KJA
+rs325485,chr5,104659667,Multisite chronic pain,3E-8,NIHCOLE - RNU6-334P,Johnston KJA
+rs137863733,chr5,161463318,Multisite chronic pain,8E-10,GABRB2,Johnston KJA
+rs6915136,chr6,33683545,Multisite chronic pain,1E-8,ITPR3,Johnston KJA
+rs482786,chr6,33739822,Multisite chronic pain,2E-9,IP6K3,Johnston KJA
+rs28651968,chr6,33749647,Multisite chronic pain,2E-8,IP6K3,Johnston KJA
+rs17529077,chr6,33825555,Multisite chronic pain,1E-9,MLN - LINC01016,Johnston KJA
+rs17600945,chr6,33834486,Multisite chronic pain,1E-9,MLN - LINC01016,Johnston KJA
+rs142415291,chr6,34787535,Multisite chronic pain,9E-9,SNRPC - BLTP3A,Johnston KJA
+rs148148187,chr7,3562889,Multisite chronic pain,1E-8,SDK1,Johnston KJA
+rs10156143,chr7,96215584,Multisite chronic pain,6E-9,SLC25A13,Johnston KJA
+rs1450833,chr7,114225680,Multisite chronic pain,1E-8,FOXP2,Johnston KJA
+rs1527146,chr7,114347226,Multisite chronic pain,5E-8,FOXP2,Johnston KJA
