@@ -1,96 +1,57 @@
-# GWAS SNP Enrichment Analysis
+# Chronic pain, 107 variants
 
-A computational pipeline that maps pain-associated GWAS variants to cell-type-specific regulatory elements, identifying which cell types are most enriched for pain-related genetic signals.
+I took 107 genetic variants linked to chronic pain from the [GWAS Catalog](https://www.ebi.ac.uk/gwas/efotraits/EFO_0010100) and checked where they land across 222 maps of regulatory DNA from [CATlas](https://catlas.org/humanenhancer/data/cCREs/).
 
-## Overview
+There are [16 little experiments](experiments/). Start here → [What happens if you count near misses?](experiments/07_zoom_out.py)
 
-```
-     GWAS Catalog (pain SNPs)
-              │
-     ┌────────┴────────┐
-     │  SNP Mapping &   │
-     │  Density Profiling│
-     └────────┬────────┘
-              │
-   ┌──────────┴──────────┐
-   │                     │
-   ▼                     ▼
-Layer 1: Global        Layer 2: Focused
-Overlap (all SNPs      Overlap (enriched
-× all cell types)      chromosome, ±500bp)
-   │                     │
-   └──────────┬──────────┘
-              ▼
-     Cell-type Ranking
+```text
+Distance to the nearest region     Variants out of 107
+
+Direct hit     ████                          14
+≤ 100 bases    ██████                        25
+≤ 500 bases    ████████████                  47
+≤ 1,000 bases  ██████████████████            70
+≤ 5,000 bases  ██████████████████████████   103
 ```
 
-**Layer 1** — tests all 107 pain-associated SNPs against 222 cell-type cCRE peak sets to identify which cell types harbor the most GWAS hits in their regulatory regions.
+One variant [missed by just 3 bases](experiments/13_near_misses.py). These counts assume both datasets use the same genome build. I haven't verified that yet.
 
-**Layer 2** — zooms into the most SNP-dense chromosome and applies a ±500bp window around each cCRE to capture proximal regulatory effects, ranking cell types by focused enrichment.
+## How main.py works
 
-## Data
+```text
+                  107 variants
+                       │
+           ┌───────────┴───────────┐
+           ▼                       ▼
+    All chromosomes       Chromosome with the
+                          most variants per base
+           │                       │
+    Direct overlaps       Allow 500 bases either side
+           │                       │
+           └───────────┬───────────┘
+                       ▼
+            Rank cell maps by hits
+```
 
-### SNP Data
-- **File:** `data/pain_snps_clean.csv`
-- **Source:** [GWAS Catalog — EFO_0010100](https://www.ebi.ac.uk/gwas/efotraits/EFO_0010100)
-- 107 SNP associations for pain-related traits (rsIDs, chromosomal positions, p-values)
+## Run it
 
-### Cell-Type Peak Data
-- **Files:** `data/peaks/*.bed` (222 cell-type BED files)
-- **Source:** [CATlas Human Enhancer Atlas — cCREs](https://catlas.org/humanenhancer/data/cCREs/)
-- Candidate cis-regulatory elements (cCREs) per cell type from single-cell ATAC-seq
-
-## What the Pipeline Does
-
-1. **Loads SNPs** from the GWAS catalog CSV and normalizes chromosome names
-2. **Computes per-chromosome SNP density** (SNPs / chromosome length in bp, hg38)
-3. **Identifies enriched chromosomes** — those above average density, with fold-change
-4. **Layer 1 overlap** — intersects all SNPs with each cell type's cCRE peaks, ranks by hit count
-5. **Layer 2 overlap** — focuses on the most enriched chromosome with a ±500bp window for higher sensitivity
-
-## Usage
+Python 3, no extra packages. Pick any command from the repo root.
 
 ```bash
-python main.py
+python3 experiments/07_zoom_out.py
+python3 experiments/run_all.py
+python3 main.py
 ```
 
-No dependencies beyond Python 3 standard library.
-
-## Example Output
-
-```
-loaded 107 SNPs across 22 chromosomes
-avg density: 3.52e-08
-
-enriched chromosomes:
-  chr1   1.73x
-  chr3   2.18x
-  ...
-
-most enriched: chr3 at 2.18x
-
--- layer 1: global overlap (107 SNPs) --
-top 10:
-  1. Astrocyte_1  12
-  2. Microglia    11
-  ...
-
--- layer 2: chr3 overlap (9 SNPs, 500bp window) --
-  1. Oligodendrocyte  3
-  2. Astrocyte_1      2
-  ...
-```
-
-## Project Structure
-
-```
+```text
 gwas-snp-analysis/
-├── main.py                    # Analysis pipeline
-├── data/
-│   ├── pain_snps_clean.csv    # GWAS pain SNP associations
-│   └── peaks/                 # 222 cell-type cCRE BED files
-│       ├── Astrocyte_1.bed
-│       ├── Microglia.bed
-│       └── ...
-└── README.md
+├── main.py
+├── experiments/
+│   ├── 01_photo_finish.py
+│   ├── …
+│   ├── 16_farthest_out.py
+│   └── run_all.py
+└── data/
+    ├── pain_snps_clean.csv
+    └── peaks/
 ```
