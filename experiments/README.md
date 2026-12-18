@@ -1,9 +1,16 @@
-# Tiny experiments in chronic pain genetics
+# 16 little experiments
 
-Run `python3 experiments/run_all.py` from the project root, or try just one with `python3 experiments/07_zoom_out.py`. The first run that uses cell maps builds a local cache.
+One question per file. Pick whatever looks interesting.
 
-Start with **07**. Change the distance in bases and watch how many of the 107 variants count as hits. **13** shows which variants were just outside. **09** and **15** ask how much of the pattern survives when you remove the busiest variants.
+- [How close are the two closest variants?](01_photo_finish.py)
+- [What happens if we count near misses?](07_zoom_out.py)
+- [What if we drop the top three?](09_remove_the_top_three.py)
 
-Each numbered file starts with its question. Shared file reading and distance calculations live in `_data.py`. A direct hit means a variant falls inside a BED interval. Multiple intervals in one map count once per variant.
+Run one or all of them from the repo root.
 
-These are exploratory counts. They assume the GWAS and BED files use the same genome build, which hasn't been verified. Neuron maps are identified by filename. Nearby variants can be correlated, and different maps can share regions. The shuffle samples only from these 107 variants.
+```bash
+python3 experiments/07_zoom_out.py
+python3 experiments/run_all.py
+```
+
+One caveat — I haven't checked whether both datasets use the same genome build.
