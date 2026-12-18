@@ -35,8 +35,6 @@ One variant [missed by just 3 bases](experiments/13_near_misses.py). These count
 
 ## Run it
 
-Python 3, no extra packages. Pick any command from the repo root.
-
 ```bash
 python3 experiments/07_zoom_out.py
 python3 experiments/run_all.py
